@@ -25,7 +25,7 @@ Import only the target package selected by the application's policies:
 
 ```toml
 [dependencies]
-adreno-643 = { path = "../Compatibilities/Adreno643" }
+adreno-643 = { path = "../../Compatibilities/Adreno643" }
 ```
 
 `Adreno643` imports the portable Vulkan package and adds only the quirks
@@ -36,7 +36,7 @@ QNN applications import a single package:
 
 ```toml
 [dependencies]
-qnn = { path = "../Compatibilities/QNN" }
+qnn = { path = "../../Compatibilities/QNN" }
 ```
 
 The QNN package requires a separately obtained Qualcomm AI Runtime SDK through
@@ -106,6 +106,12 @@ absolute difference was one FP16 ULP and the mean absolute difference was
 
 Passing an isolated projection is not sufficient to certify a complete model
 or a different Vulkan driver.
+
+## WebGPU status
+
+WebGPU experiments are recorded in [WebGPU/README.md](WebGPU/README.md).
+The prototype is not an installable package in the 1.0.0 release; no
+WebGPU-specific compatibility source or manifest is shipped.
 
 ## License
 
